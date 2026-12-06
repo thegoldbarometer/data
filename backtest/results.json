@@ -1,36 +1,36 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-06T10:00:10",
+  "generated_at": "2026-12-06T10:00:09",
   "backtest_window": {
     "start": "1971-01-31",
-    "end": "2026-10-31",
-    "n_months": 670
+    "end": "2026-11-30",
+    "n_months": 671
   },
   "gold_price_source": "World Bank Pink Sheet (CC BY 4.0), monthly USD/toz",
   "cpi_source": "BLS CUSR0000SA0 (US CPI-U)",
   "pillar_coverage": {
     "real_rates": {
-      "n_months": 670,
+      "n_months": 671,
       "first_active_month": "1971-01-31"
     },
     "entry_price": {
-      "n_months": 670,
+      "n_months": 671,
       "first_active_month": "1971-01-31"
     },
     "structural_demand": {
-      "n_months": 279,
+      "n_months": 280,
       "first_active_month": "2003-08-31"
     },
     "dollar": {
-      "n_months": 191,
+      "n_months": 192,
       "first_active_month": "2010-12-31"
     },
     "positioning": {
-      "n_months": 186,
+      "n_months": 187,
       "first_active_month": "2011-05-31"
     },
     "volatility": {
-      "n_months": 147,
+      "n_months": 148,
       "first_active_month": "2014-08-31"
     },
     "premiums": {
@@ -384,12 +384,12 @@
         "unit": "percent"
       },
       "fwd_1y_real": {
-        "n": 377,
-        "median": 3.1,
-        "mean": 8.05,
-        "p10": -13.5,
+        "n": 378,
+        "median": 3.07,
+        "mean": 7.77,
+        "p10": -13.65,
         "p90": 32.42,
-        "min": -42.58,
+        "min": -99.7,
         "max": 161.14,
         "unit": "percent"
       },
@@ -404,19 +404,19 @@
         "unit": "percent"
       },
       "fwd_3y_nominal": {
-        "n": 371,
-        "median": 17.67,
-        "mean": 44.93,
+        "n": 372,
+        "median": 17.83,
+        "mean": 45.06,
         "p10": -21.04,
-        "p90": 129.86,
+        "p90": 128.52,
         "min": -40.39,
         "max": 411.36,
         "unit": "percent"
       },
       "fwd_3y_real": {
-        "n": 369,
-        "median": 4.93,
-        "mean": 26.04,
+        "n": 370,
+        "median": 5.05,
+        "mean": 26.23,
         "p10": -28.48,
         "p90": 101.1,
         "min": -49.91,
@@ -424,9 +424,9 @@
         "unit": "percent"
       },
       "maxdd_3y": {
-        "n": 371,
-        "median": -6.86,
-        "mean": -10.43,
+        "n": 372,
+        "median": -6.85,
+        "mean": -10.4,
         "p10": -28.82,
         "p90": 0.0,
         "min": -53.33,
@@ -434,9 +434,9 @@
         "unit": "percent"
       },
       "fwd_5y_nominal": {
-        "n": 347,
-        "median": 44.05,
-        "mean": 58.67,
+        "n": 348,
+        "median": 44.15,
+        "mean": 58.81,
         "p10": -26.11,
         "p90": 160.32,
         "min": -55.11,
@@ -444,9 +444,9 @@
         "unit": "percent"
       },
       "fwd_5y_real": {
-        "n": 345,
-        "median": 20.22,
-        "mean": 28.23,
+        "n": 346,
+        "median": 21.32,
+        "mean": 28.41,
         "p10": -33.84,
         "p90": 115.92,
         "min": -66.87,
@@ -454,9 +454,9 @@
         "unit": "percent"
       },
       "maxdd_5y": {
-        "n": 347,
-        "median": -8.64,
-        "mean": -12.49,
+        "n": 348,
+        "median": -8.65,
+        "mean": -12.48,
         "p10": -34.39,
         "p90": 0.0,
         "min": -55.64,
@@ -464,9 +464,9 @@
         "unit": "percent"
       },
       "fwd_10y_nominal": {
-        "n": 304,
-        "median": 83.97,
-        "mean": 127.8,
+        "n": 305,
+        "median": 84.29,
+        "mean": 128.06,
         "p10": -25.47,
         "p90": 284.64,
         "min": -43.55,
@@ -474,9 +474,9 @@
         "unit": "percent"
       },
       "fwd_10y_real": {
-        "n": 303,
+        "n": 304,
         "median": 28.09,
-        "mean": 56.54,
+        "mean": 56.78,
         "p10": -43.86,
         "p90": 181.15,
         "min": -64.27,
@@ -484,9 +484,9 @@
         "unit": "percent"
       },
       "maxdd_10y": {
-        "n": 304,
-        "median": -12.87,
-        "mean": -16.29,
+        "n": 305,
+        "median": -12.81,
+        "mean": -16.25,
         "p10": -35.19,
         "p90": 0.0,
         "min": -55.7,
@@ -495,9 +495,9 @@
       },
       "hit_rate_1y_vs_all_median": 0.5105820105820106,
       "dca_vs_lump_5y_pct": {
-        "n": 347,
+        "n": 348,
         "median": -2.66,
-        "mean": -3.6,
+        "mean": -3.58,
         "p10": -14.62,
         "p90": 7.0,
         "min": -36.47,
@@ -505,9 +505,9 @@
         "unit": "percent"
       },
       "lump_5y_return_pct": {
-        "n": 347,
-        "median": 44.05,
-        "mean": 58.67,
+        "n": 348,
+        "median": 44.15,
+        "mean": 58.81,
         "p10": -26.11,
         "p90": 160.32,
         "min": -55.11,
@@ -515,9 +515,9 @@
         "unit": "percent"
       },
       "dca_5y_return_pct": {
-        "n": 347,
-        "median": 43.01,
-        "mean": 50.48,
+        "n": 348,
+        "median": 43.03,
+        "mean": 50.66,
         "p10": -26.07,
         "p90": 142.06,
         "min": -49.65,
@@ -528,11 +528,11 @@
     "Unfavorable": {
       "zone": "Unfavorable",
       "band": "20-39",
-      "n_months": 154,
+      "n_months": 155,
       "fwd_1y_nominal": {
-        "n": 143,
-        "median": 3.66,
-        "mean": 9.6,
+        "n": 144,
+        "median": 3.43,
+        "mean": 9.49,
         "p10": -15.04,
         "p90": 39.28,
         "min": -31.67,
@@ -550,9 +550,9 @@
         "unit": "percent"
       },
       "maxdd_1y": {
-        "n": 143,
-        "median": -3.43,
-        "mean": -7.23,
+        "n": 144,
+        "median": -3.63,
+        "mean": -7.22,
         "p10": -18.4,
         "p90": 0.0,
         "min": -33.47,
@@ -649,7 +649,7 @@
         "max": 0.0,
         "unit": "percent"
       },
-      "hit_rate_1y_vs_all_median": 0.46853146853146854,
+      "hit_rate_1y_vs_all_median": 0.4652777777777778,
       "dca_vs_lump_5y_pct": {
         "n": 126,
         "median": 0.3,
@@ -869,23 +869,23 @@
       "n_months": 379,
       "opportunity_cost_of_selling_median_1y": 0.06513084905044697,
       "drawdown_avoided_by_selling_median_1y": 0.0,
-      "opportunity_cost_of_selling_median_3y": 0.17666666666666675,
+      "opportunity_cost_of_selling_median_3y": 0.17830965535385424,
       "drawdown_avoided_by_selling_median_3y": 0.0,
-      "opportunity_cost_of_selling_median_5y": 0.44047619047619047,
+      "opportunity_cost_of_selling_median_5y": 0.44149245063879206,
       "drawdown_avoided_by_selling_median_5y": 0.0,
       "median_maxdd_avoided_by_selling_1y": 0.036314935064935105
     },
     "Unfavorable": {
       "zone": "Unfavorable",
       "band": "20-39",
-      "n_months": 154,
-      "opportunity_cost_of_selling_median_1y": 0.03664921465968596,
+      "n_months": 155,
+      "opportunity_cost_of_selling_median_1y": 0.03430634248966036,
       "drawdown_avoided_by_selling_median_1y": 0.0,
       "opportunity_cost_of_selling_median_3y": 0.0,
       "drawdown_avoided_by_selling_median_3y": 0.05118853202685536,
       "opportunity_cost_of_selling_median_5y": 0.0,
       "drawdown_avoided_by_selling_median_5y": 0.0024854685568501678,
-      "median_maxdd_avoided_by_selling_1y": 0.034267912772585674
+      "median_maxdd_avoided_by_selling_1y": 0.036266609447517306
     },
     "Historically very unfavorable": {
       "zone": "Historically very unfavorable",
@@ -968,7 +968,7 @@
           ],
           [
             "Unfavorable",
-            3.66
+            3.43
           ],
           [
             "Mixed",
@@ -988,7 +988,7 @@
             "lower_zone": "Historically very unfavorable",
             "higher_zone": "Unfavorable",
             "lower_median_pct": 9.67,
-            "higher_median_pct": 3.66
+            "higher_median_pct": 3.43
           },
           {
             "lower_zone": "Mixed",
@@ -1010,7 +1010,7 @@
           ],
           [
             "Mixed",
-            17.67
+            17.83
           ],
           [
             "Favorable",
@@ -1042,7 +1042,7 @@
           ],
           [
             "Mixed",
-            44.05
+            44.15
           ],
           [
             "Favorable",
@@ -1074,7 +1074,7 @@
           ],
           [
             "Mixed",
-            83.97
+            84.29
           ],
           [
             "Favorable",
@@ -1487,9 +1487,9 @@
             "unit": "percent"
           },
           "fwd_3y_nominal": {
-            "n": 388,
-            "median": 21.42,
-            "mean": 43.87,
+            "n": 389,
+            "median": 21.57,
+            "mean": 43.99,
             "p10": -20.0,
             "p90": 117.97,
             "min": -40.39,
@@ -1507,9 +1507,9 @@
             "unit": "percent"
           },
           "maxdd_3y": {
-            "n": 388,
-            "median": -6.88,
-            "mean": -10.7,
+            "n": 389,
+            "median": -6.86,
+            "mean": -10.68,
             "p10": -30.77,
             "p90": 0.0,
             "min": -53.33,
@@ -1517,9 +1517,9 @@
             "unit": "percent"
           },
           "fwd_5y_nominal": {
-            "n": 366,
-            "median": 50.38,
-            "mean": 64.49,
+            "n": 367,
+            "median": 50.41,
+            "mean": 64.62,
             "p10": -21.39,
             "p90": 163.68,
             "min": -55.11,
@@ -1527,9 +1527,9 @@
             "unit": "percent"
           },
           "fwd_5y_real": {
-            "n": 364,
-            "median": 26.23,
-            "mean": 32.99,
+            "n": 365,
+            "median": 26.4,
+            "mean": 33.15,
             "p10": -28.39,
             "p90": 118.19,
             "min": -66.87,
@@ -1537,9 +1537,9 @@
             "unit": "percent"
           },
           "maxdd_5y": {
-            "n": 366,
-            "median": -8.28,
-            "mean": -12.21,
+            "n": 367,
+            "median": -8.31,
+            "mean": -12.2,
             "p10": -34.39,
             "p90": 0.0,
             "min": -55.64,
@@ -1547,9 +1547,9 @@
             "unit": "percent"
           },
           "fwd_10y_nominal": {
-            "n": 306,
-            "median": 93.59,
-            "mean": 143.86,
+            "n": 307,
+            "median": 93.9,
+            "mean": 144.07,
             "p10": -6.38,
             "p90": 297.19,
             "min": -43.55,
@@ -1557,9 +1557,9 @@
             "unit": "percent"
           },
           "fwd_10y_real": {
-            "n": 304,
-            "median": 35.5,
-            "mean": 66.38,
+            "n": 305,
+            "median": 35.61,
+            "mean": 66.59,
             "p10": -39.21,
             "p90": 196.8,
             "min": -64.27,
@@ -1567,9 +1567,9 @@
             "unit": "percent"
           },
           "maxdd_10y": {
-            "n": 306,
+            "n": 307,
             "median": -11.42,
-            "mean": -15.06,
+            "mean": -15.04,
             "p10": -35.65,
             "p90": 0.0,
             "min": -55.7,
@@ -1578,9 +1578,9 @@
           },
           "hit_rate_1y_vs_all_median": 0.5204081632653061,
           "dca_vs_lump_5y_pct": {
-            "n": 366,
-            "median": -3.45,
-            "mean": -3.31,
+            "n": 367,
+            "median": -3.44,
+            "mean": -3.3,
             "p10": -14.25,
             "p90": 8.0,
             "min": -36.47,
@@ -1588,9 +1588,9 @@
             "unit": "percent"
           },
           "lump_5y_return_pct": {
-            "n": 366,
-            "median": 50.38,
-            "mean": 64.49,
+            "n": 367,
+            "median": 50.41,
+            "mean": 64.62,
             "p10": -21.39,
             "p90": 163.68,
             "min": -55.11,
@@ -1598,9 +1598,9 @@
             "unit": "percent"
           },
           "dca_5y_return_pct": {
-            "n": 366,
-            "median": 46.09,
-            "mean": 56.96,
+            "n": 367,
+            "median": 46.1,
+            "mean": 57.11,
             "p10": -23.25,
             "p90": 145.33,
             "min": -49.65,
@@ -1611,31 +1611,31 @@
         "Unfavorable": {
           "zone": "Unfavorable",
           "band": "25-44",
-          "n_months": 173,
+          "n_months": 174,
           "fwd_1y_nominal": {
-            "n": 161,
-            "median": 3.66,
-            "mean": 9.66,
+            "n": 162,
+            "median": 3.04,
+            "mean": 9.56,
             "p10": -12.24,
-            "p90": 40.4,
+            "p90": 39.28,
             "min": -29.44,
             "max": 89.01,
             "unit": "percent"
           },
           "fwd_1y_real": {
-            "n": 159,
+            "n": 160,
             "median": -0.42,
-            "mean": 5.79,
-            "p10": -16.22,
+            "mean": 5.13,
+            "p10": -16.26,
             "p90": 35.01,
-            "min": -33.82,
+            "min": -99.7,
             "max": 76.36,
             "unit": "percent"
           },
           "maxdd_1y": {
-            "n": 161,
-            "median": -2.43,
-            "mean": -5.3,
+            "n": 162,
+            "median": -2.5,
+            "mean": -5.31,
             "p10": -14.15,
             "p90": 0.0,
             "min": -33.47,
@@ -1653,11 +1653,11 @@
             "unit": "percent"
           },
           "fwd_3y_real": {
-            "n": 140,
-            "median": -4.68,
-            "mean": 9.58,
-            "p10": -30.38,
-            "p90": 53.34,
+            "n": 141,
+            "median": -4.66,
+            "mean": 10.19,
+            "p10": -29.55,
+            "p90": 55.9,
             "min": -37.53,
             "max": 267.04,
             "unit": "percent"
@@ -1732,7 +1732,7 @@
             "max": 0.0,
             "unit": "percent"
           },
-          "hit_rate_1y_vs_all_median": 0.4472049689440994,
+          "hit_rate_1y_vs_all_median": 0.4444444444444444,
           "dca_vs_lump_5y_pct": {
             "n": 139,
             "median": -0.11,
@@ -2153,9 +2153,9 @@
             "unit": "percent"
           },
           "fwd_5y_real": {
-            "n": 215,
-            "median": 32.55,
-            "mean": 47.73,
+            "n": 216,
+            "median": 32.58,
+            "mean": 47.92,
             "p10": -25.89,
             "p90": 137.65,
             "min": -62.19,
@@ -2183,9 +2183,9 @@
             "unit": "percent"
           },
           "fwd_10y_real": {
-            "n": 167,
-            "median": 35.66,
-            "mean": 89.19,
+            "n": 168,
+            "median": 36.38,
+            "mean": 89.44,
             "p10": -15.73,
             "p90": 299.05,
             "min": -64.27,
@@ -2239,9 +2239,9 @@
           "band": "35-54",
           "n_months": 321,
           "fwd_1y_nominal": {
-            "n": 315,
-            "median": 6.89,
-            "mean": 14.27,
+            "n": 316,
+            "median": 6.87,
+            "mean": 14.21,
             "p10": -9.93,
             "p90": 44.15,
             "min": -34.61,
@@ -2249,19 +2249,19 @@
             "unit": "percent"
           },
           "fwd_1y_real": {
-            "n": 314,
-            "median": 3.41,
-            "mean": 9.43,
-            "p10": -13.23,
+            "n": 315,
+            "median": 3.36,
+            "mean": 9.09,
+            "p10": -13.25,
             "p90": 36.87,
-            "min": -40.99,
+            "min": -99.7,
             "max": 136.79,
             "unit": "percent"
           },
           "maxdd_1y": {
-            "n": 315,
-            "median": -2.58,
-            "mean": -5.32,
+            "n": 316,
+            "median": -2.62,
+            "mean": -5.33,
             "p10": -13.94,
             "p90": 0.0,
             "min": -39.32,
@@ -2269,9 +2269,9 @@
             "unit": "percent"
           },
           "fwd_3y_nominal": {
-            "n": 296,
-            "median": 14.58,
-            "mean": 47.9,
+            "n": 297,
+            "median": 14.91,
+            "mean": 48.05,
             "p10": -22.72,
             "p90": 150.54,
             "min": -40.39,
@@ -2279,9 +2279,9 @@
             "unit": "percent"
           },
           "fwd_3y_real": {
-            "n": 294,
-            "median": 2.24,
-            "mean": 27.99,
+            "n": 295,
+            "median": 2.31,
+            "mean": 28.22,
             "p10": -29.02,
             "p90": 112.75,
             "min": -49.91,
@@ -2289,9 +2289,9 @@
             "unit": "percent"
           },
           "maxdd_3y": {
-            "n": 296,
-            "median": -6.88,
-            "mean": -10.02,
+            "n": 297,
+            "median": -6.86,
+            "mean": -9.98,
             "p10": -26.23,
             "p90": 0.0,
             "min": -53.33,
@@ -2299,9 +2299,9 @@
             "unit": "percent"
           },
           "fwd_5y_nominal": {
-            "n": 274,
-            "median": 22.72,
-            "mean": 50.24,
+            "n": 275,
+            "median": 23.53,
+            "mean": 50.46,
             "p10": -28.65,
             "p90": 158.87,
             "min": -55.11,
@@ -2319,9 +2319,9 @@
             "unit": "percent"
           },
           "maxdd_5y": {
-            "n": 274,
-            "median": -9.27,
-            "mean": -12.86,
+            "n": 275,
+            "median": -9.25,
+            "mean": -12.84,
             "p10": -33.51,
             "p90": 0.0,
             "min": -55.64,
@@ -2329,11 +2329,11 @@
             "unit": "percent"
           },
           "fwd_10y_nominal": {
-            "n": 261,
-            "median": 57.72,
-            "mean": 120.55,
+            "n": 262,
+            "median": 58.39,
+            "mean": 120.88,
             "p10": -26.8,
-            "p90": 276.23,
+            "p90": 269.26,
             "min": -42.36,
             "max": 1052.5,
             "unit": "percent"
@@ -2349,20 +2349,20 @@
             "unit": "percent"
           },
           "maxdd_10y": {
-            "n": 261,
-            "median": -13.8,
-            "mean": -16.97,
+            "n": 262,
+            "median": -13.73,
+            "mean": -16.93,
             "p10": -34.39,
             "p90": 0.0,
             "min": -55.7,
             "max": 0.0,
             "unit": "percent"
           },
-          "hit_rate_1y_vs_all_median": 0.5206349206349207,
+          "hit_rate_1y_vs_all_median": 0.5189873417721519,
           "dca_vs_lump_5y_pct": {
-            "n": 274,
-            "median": -1.9,
-            "mean": -3.34,
+            "n": 275,
+            "median": -1.72,
+            "mean": -3.33,
             "p10": -15.53,
             "p90": 6.76,
             "min": -36.47,
@@ -2370,9 +2370,9 @@
             "unit": "percent"
           },
           "lump_5y_return_pct": {
-            "n": 274,
-            "median": 22.72,
-            "mean": 50.24,
+            "n": 275,
+            "median": 23.53,
+            "mean": 50.46,
             "p10": -28.65,
             "p90": 158.87,
             "min": -55.11,
@@ -2380,9 +2380,9 @@
             "unit": "percent"
           },
           "dca_5y_return_pct": {
-            "n": 274,
-            "median": 18.91,
-            "mean": 41.76,
+            "n": 275,
+            "median": 20.96,
+            "mean": 42.02,
             "p10": -28.06,
             "p90": 138.9,
             "min": -49.65,
@@ -2393,7 +2393,7 @@
         "Unfavorable": {
           "zone": "Unfavorable",
           "band": "15-34",
-          "n_months": 110,
+          "n_months": 111,
           "fwd_1y_nominal": {
             "n": 104,
             "median": 2.65,
@@ -3032,12 +3032,12 @@
           "unit": "percent"
         },
         "fwd_1y_real": {
-          "n": 402,
-          "median": 2.41,
-          "mean": 7.02,
-          "p10": -14.52,
+          "n": 403,
+          "median": 2.39,
+          "mean": 6.75,
+          "p10": -14.55,
           "p90": 31.07,
-          "min": -42.58,
+          "min": -99.7,
           "max": 161.14,
           "unit": "percent"
         },
@@ -3052,9 +3052,9 @@
           "unit": "percent"
         },
         "fwd_3y_nominal": {
-          "n": 395,
-          "median": 13.78,
-          "mean": 40.53,
+          "n": 396,
+          "median": 13.82,
+          "mean": 40.66,
           "p10": -24.09,
           "p90": 117.97,
           "min": -40.39,
@@ -3062,9 +3062,9 @@
           "unit": "percent"
         },
         "fwd_3y_real": {
-          "n": 393,
-          "median": 2.16,
-          "mean": 22.57,
+          "n": 394,
+          "median": 2.23,
+          "mean": 22.75,
           "p10": -29.35,
           "p90": 97.18,
           "min": -49.91,
@@ -3072,9 +3072,9 @@
           "unit": "percent"
         },
         "maxdd_3y": {
-          "n": 395,
-          "median": -7.96,
-          "mean": -11.2,
+          "n": 396,
+          "median": -7.9,
+          "mean": -11.17,
           "p10": -30.62,
           "p90": 0.0,
           "min": -53.33,
@@ -3082,9 +3082,9 @@
           "unit": "percent"
         },
         "fwd_5y_nominal": {
-          "n": 372,
-          "median": 41.41,
-          "mean": 56.27,
+          "n": 373,
+          "median": 41.71,
+          "mean": 56.42,
           "p10": -26.11,
           "p90": 156.82,
           "min": -55.11,
@@ -3092,19 +3092,19 @@
           "unit": "percent"
         },
         "fwd_5y_real": {
-          "n": 370,
-          "median": 17.95,
-          "mean": 26.39,
-          "p10": -33.84,
+          "n": 371,
+          "median": 18.13,
+          "mean": 26.56,
+          "p10": -33.83,
           "p90": 115.36,
           "min": -66.87,
           "max": 165.2,
           "unit": "percent"
         },
         "maxdd_5y": {
-          "n": 372,
-          "median": -9.31,
-          "mean": -13.27,
+          "n": 373,
+          "median": -9.3,
+          "mean": -13.26,
           "p10": -34.69,
           "p90": 0.0,
           "min": -55.64,
@@ -3112,9 +3112,9 @@
           "unit": "percent"
         },
         "fwd_10y_nominal": {
-          "n": 329,
-          "median": 77.75,
-          "mean": 124.33,
+          "n": 330,
+          "median": 77.86,
+          "mean": 124.58,
           "p10": -25.47,
           "p90": 288.79,
           "min": -43.55,
@@ -3122,9 +3122,9 @@
           "unit": "percent"
         },
         "fwd_10y_real": {
-          "n": 327,
-          "median": 26.17,
-          "mean": 53.89,
+          "n": 328,
+          "median": 26.19,
+          "mean": 54.13,
           "p10": -43.86,
           "p90": 183.24,
           "min": -64.27,
@@ -3132,9 +3132,9 @@
           "unit": "percent"
         },
         "maxdd_10y": {
-          "n": 329,
-          "median": -13.8,
-          "mean": -17.09,
+          "n": 330,
+          "median": -13.73,
+          "mean": -17.06,
           "p10": -35.35,
           "p90": 0.0,
           "min": -55.7,
@@ -3143,9 +3143,9 @@
         },
         "hit_rate_1y_vs_all_median": 0.4838709677419355,
         "dca_vs_lump_5y_pct": {
-          "n": 372,
-          "median": -2.08,
-          "mean": -3.05,
+          "n": 373,
+          "median": -2.07,
+          "mean": -3.04,
           "p10": -14.12,
           "p90": 7.57,
           "min": -36.47,
@@ -3153,9 +3153,9 @@
           "unit": "percent"
         },
         "lump_5y_return_pct": {
-          "n": 372,
-          "median": 41.41,
-          "mean": 56.27,
+          "n": 373,
+          "median": 41.71,
+          "mean": 56.42,
           "p10": -26.11,
           "p90": 156.82,
           "min": -55.11,
@@ -3163,9 +3163,9 @@
           "unit": "percent"
         },
         "dca_5y_return_pct": {
-          "n": 372,
-          "median": 41.06,
-          "mean": 49.13,
+          "n": 373,
+          "median": 41.25,
+          "mean": 49.3,
           "p10": -26.07,
           "p90": 142.06,
           "min": -49.65,
@@ -3176,13 +3176,13 @@
       "Unfavorable": {
         "zone": "Unfavorable",
         "band": "20-39",
-        "n_months": 152,
+        "n_months": 153,
         "fwd_1y_nominal": {
-          "n": 141,
-          "median": 6.45,
-          "mean": 10.47,
+          "n": 142,
+          "median": 5.86,
+          "mean": 10.35,
           "p10": -15.04,
-          "p90": 41.3,
+          "p90": 40.75,
           "min": -31.67,
           "max": 89.01,
           "unit": "percent"
@@ -3198,8 +3198,8 @@
           "unit": "percent"
         },
         "maxdd_1y": {
-          "n": 141,
-          "median": -3.33,
+          "n": 142,
+          "median": -3.35,
           "mean": -7.02,
           "p10": -18.4,
           "p90": 0.0,
@@ -3297,7 +3297,7 @@
           "max": 0.0,
           "unit": "percent"
         },
-        "hit_rate_1y_vs_all_median": 0.5035460992907801,
+        "hit_rate_1y_vs_all_median": 0.5,
         "dca_vs_lump_5y_pct": {
           "n": 124,
           "median": -0.06,

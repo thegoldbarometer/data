@@ -1,6 +1,6 @@
 {
   "note": "Stationary bootstrap, mean block = horizon, 10000 draws, seed fixed. Computed by scripts/backtest/uncertainty.py. Published on the site at /methodology/ section 8.",
-  "record_months": 670,
+  "record_months": 671,
   "zones": [
     {
       "zone": "Favorable",
@@ -410,29 +410,29 @@
         },
         {
           "horizon": "5y nominal",
-          "n_months_with_data": 347,
-          "n_nonoverlapping_windows": 5.78,
-          "median_pct": 44.0,
+          "n_months_with_data": 348,
+          "n_nonoverlapping_windows": 5.8,
+          "median_pct": 44.1,
           "ci90_pct": [
             4.3,
-            80.8
+            81.2
           ]
         },
         {
           "horizon": "5y real",
-          "n_months_with_data": 345,
-          "n_nonoverlapping_windows": 5.75,
-          "median_pct": 20.2,
+          "n_months_with_data": 346,
+          "n_nonoverlapping_windows": 5.77,
+          "median_pct": 21.3,
           "ci90_pct": [
             -10.8,
-            41.0
+            41.3
           ]
         }
       ]
     },
     {
       "zone": "Unfavorable",
-      "n_months": 154,
+      "n_months": 155,
       "n_episodes": 21,
       "episodes": [
         {
@@ -537,19 +537,19 @@
         },
         {
           "from": "2026-03",
-          "to": "2026-10",
-          "months": 8
+          "to": "2026-11",
+          "months": 9
         }
       ],
       "horizons": [
         {
           "horizon": "1y nominal",
-          "n_months_with_data": 143,
-          "n_nonoverlapping_windows": 11.92,
-          "median_pct": 3.7,
+          "n_months_with_data": 144,
+          "n_nonoverlapping_windows": 12.0,
+          "median_pct": 3.4,
           "ci90_pct": [
-            -2.9,
-            16.0
+            -3.7,
+            14.4
           ]
         },
         {
@@ -558,8 +558,8 @@
           "n_nonoverlapping_windows": 2.1,
           "median_pct": -0.2,
           "ci90_pct": [
-            -11.5,
-            8.0
+            -11.3,
+            7.9
           ]
         },
         {
@@ -634,8 +634,8 @@
     "what": "Favorable minus Unfavorable, median 5y real",
     "point_pct": 64.3,
     "ci90_pct": [
-      36.7,
-      119.8
+      36.9,
+      119.4
     ],
     "share_of_draws_positive_pct": 100.0
   }
