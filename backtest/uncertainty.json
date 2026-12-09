@@ -4,7 +4,7 @@
   "zones": [
     {
       "zone": "Favorable",
-      "n_months": 110,
+      "n_months": 118,
       "n_episodes": 27,
       "episodes": [
         {
@@ -64,13 +64,13 @@
         },
         {
           "from": "2003-03",
-          "to": "2003-08",
-          "months": 6
+          "to": "2003-07",
+          "months": 5
         },
         {
-          "from": "2005-03",
+          "from": "2004-06",
           "to": "2005-11",
-          "months": 9
+          "months": 18
         },
         {
           "from": "2009-02",
@@ -146,40 +146,40 @@
       "horizons": [
         {
           "horizon": "1y nominal",
-          "n_months_with_data": 110,
-          "n_nonoverlapping_windows": 9.17,
-          "median_pct": 5.8,
+          "n_months_with_data": 118,
+          "n_nonoverlapping_windows": 9.83,
+          "median_pct": 7.7,
           "ci90_pct": [
-            -4.2,
-            13.7
+            -1.7,
+            13.4
           ]
         },
         {
           "horizon": "5y nominal",
-          "n_months_with_data": 110,
-          "n_nonoverlapping_windows": 1.83,
-          "median_pct": 71.3,
+          "n_months_with_data": 118,
+          "n_nonoverlapping_windows": 1.97,
+          "median_pct": 77.7,
           "ci90_pct": [
-            38.8,
-            136.6
+            41.3,
+            146.4
           ]
         },
         {
           "horizon": "5y real",
-          "n_months_with_data": 110,
-          "n_nonoverlapping_windows": 1.83,
-          "median_pct": 48.5,
+          "n_months_with_data": 118,
+          "n_nonoverlapping_windows": 1.97,
+          "median_pct": 54.9,
           "ci90_pct": [
-            23.5,
-            102.6
+            24.6,
+            109.1
           ]
         }
       ]
     },
     {
       "zone": "Mixed",
-      "n_months": 379,
-      "n_episodes": 43,
+      "n_months": 371,
+      "n_episodes": 41,
       "episodes": [
         {
           "from": "1971-06",
@@ -297,14 +297,9 @@
           "months": 1
         },
         {
-          "from": "2003-09",
-          "to": "2003-11",
-          "months": 3
-        },
-        {
-          "from": "2004-02",
-          "to": "2005-02",
-          "months": 13
+          "from": "2003-08",
+          "to": "2004-05",
+          "months": 10
         },
         {
           "from": "2005-12",
@@ -387,45 +382,40 @@
           "months": 35
         },
         {
-          "from": "2025-09",
+          "from": "2025-10",
           "to": "2025-10",
-          "months": 2
-        },
-        {
-          "from": "2026-02",
-          "to": "2026-02",
           "months": 1
         }
       ],
       "horizons": [
         {
           "horizon": "1y nominal",
-          "n_months_with_data": 378,
-          "n_nonoverlapping_windows": 31.5,
-          "median_pct": 6.5,
+          "n_months_with_data": 371,
+          "n_nonoverlapping_windows": 30.92,
+          "median_pct": 5.9,
           "ci90_pct": [
-            0.5,
-            15.6
+            0.1,
+            15.4
           ]
         },
         {
           "horizon": "5y nominal",
-          "n_months_with_data": 348,
-          "n_nonoverlapping_windows": 5.8,
-          "median_pct": 44.1,
+          "n_months_with_data": 342,
+          "n_nonoverlapping_windows": 5.7,
+          "median_pct": 42.5,
           "ci90_pct": [
-            4.3,
-            81.2
+            4.2,
+            79.0
           ]
         },
         {
           "horizon": "5y real",
-          "n_months_with_data": 346,
-          "n_nonoverlapping_windows": 5.77,
-          "median_pct": 21.3,
+          "n_months_with_data": 340,
+          "n_nonoverlapping_windows": 5.67,
+          "median_pct": 19.2,
           "ci90_pct": [
             -10.8,
-            41.3
+            39.9
           ]
         }
       ]
@@ -433,7 +423,7 @@
     {
       "zone": "Unfavorable",
       "n_months": 155,
-      "n_episodes": 21,
+      "n_episodes": 19,
       "episodes": [
         {
           "from": "1972-01",
@@ -516,60 +506,50 @@
           "months": 5
         },
         {
-          "from": "2003-12",
-          "to": "2004-01",
-          "months": 2
-        },
-        {
           "from": "2006-03",
           "to": "2006-07",
           "months": 5
         },
         {
           "from": "2024-04",
-          "to": "2025-08",
-          "months": 17
+          "to": "2025-09",
+          "months": 18
         },
         {
           "from": "2025-11",
-          "to": "2026-01",
-          "months": 3
-        },
-        {
-          "from": "2026-03",
           "to": "2026-11",
-          "months": 9
+          "months": 13
         }
       ],
       "horizons": [
         {
           "horizon": "1y nominal",
-          "n_months_with_data": 144,
-          "n_nonoverlapping_windows": 12.0,
-          "median_pct": 3.4,
+          "n_months_with_data": 143,
+          "n_nonoverlapping_windows": 11.92,
+          "median_pct": 3.7,
           "ci90_pct": [
             -3.7,
-            14.4
+            16.9
           ]
         },
         {
           "horizon": "5y nominal",
-          "n_months_with_data": 126,
-          "n_nonoverlapping_windows": 2.1,
-          "median_pct": -0.2,
+          "n_months_with_data": 124,
+          "n_nonoverlapping_windows": 2.07,
+          "median_pct": -1.3,
           "ci90_pct": [
-            -11.3,
-            7.9
+            -11.9,
+            7.8
           ]
         },
         {
           "horizon": "5y real",
-          "n_months_with_data": 126,
-          "n_nonoverlapping_windows": 2.1,
-          "median_pct": -15.8,
+          "n_months_with_data": 124,
+          "n_nonoverlapping_windows": 2.07,
+          "median_pct": -16.4,
           "ci90_pct": [
             -27.7,
-            -9.2
+            -9.5
           ]
         }
       ]
@@ -632,10 +612,10 @@
   ],
   "spread_5y_real": {
     "what": "Favorable minus Unfavorable, median 5y real",
-    "point_pct": 64.3,
+    "point_pct": 71.3,
     "ci90_pct": [
-      36.9,
-      119.4
+      39.9,
+      128.6
     ],
     "share_of_draws_positive_pct": 100.0
   }

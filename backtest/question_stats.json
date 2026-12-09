@@ -10,12 +10,12 @@
         "zone": "Unfavorable",
         "band": "20-39",
         "n_months": 155,
-        "n_reached_better": 146,
-        "median_wait_months": 14.0,
+        "n_reached_better": 142,
+        "median_wait_months": 14.5,
         "median_price_change_while_waiting_pct": 2.4,
-        "share_reached_within_1y_pct": 43.9,
-        "share_reached_within_5y_pct": 81.7,
-        "n_with_full_5y_window": 126
+        "share_reached_within_1y_pct": 40.6,
+        "share_reached_within_5y_pct": 81.5,
+        "n_with_full_5y_window": 124
       },
       {
         "zone": "Historically very unfavorable",
@@ -289,9 +289,9 @@
         "months_to_recover_nominal": 18,
         "recovered_real_month": "2009-09-30",
         "months_to_recover_real": 18,
-        "score_at_peak": 50,
+        "score_at_peak": 51,
         "zone_at_peak": "Mixed",
-        "score_at_trough": 45,
+        "score_at_trough": 46,
         "zone_at_trough": "Mixed"
       },
       {
@@ -321,8 +321,8 @@
         "months_to_recover_nominal": null,
         "recovered_real_month": null,
         "months_to_recover_real": null,
-        "score_at_peak": 40,
-        "zone_at_peak": "Mixed",
+        "score_at_peak": 39,
+        "zone_at_peak": "Unfavorable",
         "score_at_trough": 32,
         "zone_at_trough": "Unfavorable"
       }
@@ -742,7 +742,7 @@
         "gain_real_pct": 473.1,
         "worst_drop_pct": 0.0,
         "longest_stretch_below_months": 0,
-        "score_year_avg": 57,
+        "score_year_avg": 59,
         "zone_year": "Mixed"
       },
       {
@@ -754,7 +754,7 @@
         "gain_real_pct": 422.8,
         "worst_drop_pct": 0.0,
         "longest_stretch_below_months": 0,
-        "score_year_avg": 48,
+        "score_year_avg": 59,
         "zone_year": "Mixed"
       },
       {
@@ -766,7 +766,7 @@
         "gain_real_pct": 397.2,
         "worst_drop_pct": 0.0,
         "longest_stretch_below_months": 0,
-        "score_year_avg": 67,
+        "score_year_avg": 69,
         "zone_year": "Favorable"
       },
       {
@@ -790,7 +790,7 @@
         "gain_real_pct": 237.2,
         "worst_drop_pct": 0.0,
         "longest_stretch_below_months": 0,
-        "score_year_avg": 50,
+        "score_year_avg": 49,
         "zone_year": "Mixed"
       },
       {
@@ -802,7 +802,7 @@
         "gain_real_pct": 179.5,
         "worst_drop_pct": -1.5,
         "longest_stretch_below_months": 1,
-        "score_year_avg": 49,
+        "score_year_avg": 50,
         "zone_year": "Mixed"
       },
       {
@@ -910,8 +910,8 @@
         "gain_real_pct": 120.7,
         "worst_drop_pct": -4.7,
         "longest_stretch_below_months": 6,
-        "score_year_avg": 60,
-        "zone_year": "Favorable"
+        "score_year_avg": 59,
+        "zone_year": "Mixed"
       },
       {
         "year": 2018,
@@ -1772,7 +1772,7 @@
         "low": 328.0,
         "low_month": "2003-04-30",
         "change_pct": 17.3,
-        "score_year_avg": 57,
+        "score_year_avg": 59,
         "zone_year": "Mixed"
       },
       {
@@ -1786,7 +1786,7 @@
         "low": 384.0,
         "low_month": "2004-05-31",
         "change_pct": 12.5,
-        "score_year_avg": 48,
+        "score_year_avg": 59,
         "zone_year": "Mixed"
       },
       {
@@ -1800,7 +1800,7 @@
         "low": 422.0,
         "low_month": "2005-05-31",
         "change_pct": 8.7,
-        "score_year_avg": 67,
+        "score_year_avg": 69,
         "zone_year": "Favorable"
       },
       {
@@ -1828,7 +1828,7 @@
         "low": 631.0,
         "low_month": "2007-01-31",
         "change_pct": 15.3,
-        "score_year_avg": 50,
+        "score_year_avg": 49,
         "zone_year": "Mixed"
       },
       {
@@ -1842,7 +1842,7 @@
         "low": 761.0,
         "low_month": "2008-11-30",
         "change_pct": 25.1,
-        "score_year_avg": 49,
+        "score_year_avg": 50,
         "zone_year": "Mixed"
       },
       {
@@ -1968,8 +1968,8 @@
         "low": 1192.0,
         "low_month": "2017-01-31",
         "change_pct": 0.7,
-        "score_year_avg": 60,
-        "zone_year": "Favorable"
+        "score_year_avg": 59,
+        "zone_year": "Mixed"
       },
       {
         "year": 2018,

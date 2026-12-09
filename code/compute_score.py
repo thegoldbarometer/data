@@ -80,7 +80,7 @@ EVIDENCE_GRADES = {
 # Engine build: bumped on every implementation change that alters output.
 # Published in latest.json and the daily archive so readings from
 # different engines are distinguishable (verification wave 2026-08-12).
-ENGINE_BUILD = "2026-10-22"  # retail premiums part: whole basket, one unit by check or wire (was 2026-08-12)
+ENGINE_BUILD = "2026-12-09"  # central-bank sum read from 2002, the 18 rows of 2000-07 to 2001-12 removed (was 2026-10-22: retail premiums basket)
 
 # Zones per DESIGN 1.4 (Marc-validated)
 ZONES = [
